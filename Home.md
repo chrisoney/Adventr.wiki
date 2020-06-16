@@ -1,3 +1,5 @@
+![](https://i.imgur.com/E1jaBVW.jpg)
+
 # Welcome to the Adventr wiki!
 ## Contents
 
