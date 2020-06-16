@@ -20,9 +20,7 @@
 | `created_date`     | datetime    | not null                  |
 | `edited_date`      | datetime    | not null                  |
 
-* The user is the guild member
-* Blog title would be the name of the guild they represent
-* Blog description would be information about the guild
+* index on `[username, email, session_token] unique: true`
 
 ***
 
@@ -38,8 +36,8 @@
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* A post is a quest
-* Author refers to the guild member (user) who posted it
+* index on `[author_id] unique: true`
+* `[author_id]` refers to `users`
 ***
 
 ## `reblogs`
@@ -53,8 +51,9 @@
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* A reblog is sharing the quest
-* Body is additional information that the guild member wants to add to the quest's information
+* index on `[author_id, post_id] unique: true`
+* `author_id` refers to `users`
+* `post_id` refers to `posts`
 
 ***
 
@@ -68,7 +67,9 @@
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* A user guild member my follow another guild member to have easier access to their quests
+* index on `[follower_id, followed_id] unique: true`
+* `follower_id` refers to `users`
+* `followed_id` refers to `users`
 
 ***
 
@@ -82,7 +83,9 @@
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* Temporary name. A guild member directing attention to a quest
+* index on `[liker_id, post_id] unique: true`
+* `liker_id` refers to `users`
+* `post_id` refers to `posts`
 
 ***
 
@@ -94,8 +97,6 @@
 | `tag_name`      | string      | not null                         |
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
-
-* Tags refer to classes (Wizard, paladin, ranger, etc) to outline what party members/composition are ideal for the quest
 
 ***
 
@@ -109,7 +110,9 @@
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* Join table for posts and tags
+* index on `[post_id, tag_id] unique: true`
+* `post_id` refers to `posts`
+* `tag_id` refers to `tags`
 
 ***
 
