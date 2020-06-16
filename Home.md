@@ -3,5 +3,5 @@
 
 * Link to the live page
 * MVP List
-* Project Schema
+* [Project Schema](https://github.com/chrisoney/Adventr/wiki/Schema)
 * Sample State
