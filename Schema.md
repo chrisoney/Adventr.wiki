@@ -13,8 +13,8 @@
 | `id`                | integer     | not null, primary key     |
 | `username`          | string      | not null, indexed, unique |
 | `email`             | string      | not null, indexed, unique |
-| `guild_name`        | string      | not null                  |
-| `guild_description` | string      | not null                  |
+| `guild_name`        | string      |                           |
+| `guild_description` | string      |                           |
 | `session_token`     | string      | not null, indexed, unique |
 | `password_digest`   | string      | not null                  |    
 | `created_date`      | datetime    | not null                  |
