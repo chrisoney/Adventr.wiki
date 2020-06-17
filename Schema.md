@@ -8,23 +8,23 @@
 ## `users`
 ***
 
-|   **Column Name**  |**Data Type**|        **Details**        |
-|:------------------:|:-----------:|:-------------------------:|
-| `id`               | integer     | not null, primary key     |
-| `username`         | string      | not null, indexed, unique |
-| `email`            | string      | not null, indexed, unique |
-| `blog_title`       | string      | not null                  |
-| `blog_description` | string      | not null                  |
-| `session_token`    | string      | not null, indexed, unique |
-| `password_digest`  | string      | not null                  |    
-| `created_date`     | datetime    | not null                  |
-| `edited_date`      | datetime    | not null                  |
+|   **Column Name**   |**Data Type**|        **Details**        |
+|:-------------------:|:-----------:|:-------------------------:|
+| `id`                | integer     | not null, primary key     |
+| `username`          | string      | not null, indexed, unique |
+| `email`             | string      | not null, indexed, unique |
+| `guild_name`        | string      | not null                  |
+| `guild_description` | string      | not null                  |
+| `session_token`     | string      | not null, indexed, unique |
+| `password_digest`   | string      | not null                  |    
+| `created_date`      | datetime    | not null                  |
+| `edited_date`       | datetime    | not null                  |
 
 * index on `[username, email, session_token] unique: true`
 
 ***
 
-## `posts`
+## `quests`
 ***
 | **Column Name** |**Data Type**|           **Details**            |
 |:---------------:|:-----------:|:--------------------------------:|
@@ -42,18 +42,18 @@
 
 ## `reblogs`
 ***
-| **Column Name** |**Data Type**|           **Details**            |
-|:---------------:|:-----------:|:--------------------------------:|
-| `id`            | integer     | not null, primary key            |
-| `author_id`     | integer     | not null, indexed, foreign key   |
-| `post_id`       | integer     | not null, indexed, foreign key   |
-| `body`          | string      | not null                         |
-| `created_date`  | datetime    | not null                         |
-| `edited_date`   | datetime    | not null                         |
+| **Column Name**  |**Data Type**|           **Details**            |
+|:----------------:|:-----------:|:--------------------------------:|
+| `id`             | integer     | not null, primary key            |
+| `author_id`      | integer     | not null, indexed, foreign key   |
+| `quest_id`       | integer     | not null, indexed, foreign key   |
+| `body`           | string      | not null                         |
+| `created_date`   | datetime    | not null                         |
+| `edited_date`    | datetime    | not null                         |
 
-* index on `[author_id, post_id] unique: true`
+* index on `[author_id, quest_id] unique: true`
 * `author_id` refers to `users`
-* `post_id` refers to `posts`
+* `quest_id` refers to `quests`
 
 ***
 
@@ -79,13 +79,13 @@
 |:---------------:|:-----------:|:--------------------------------:|
 | `id`            | integer     | not null, primary key            |
 | `liker_id`      | integer     | not null, indexed, foreign key   |
-| `post_id`       | integer     | not null, indexed, foreign key   |
+| `quest_id`      | integer     | not null, indexed, foreign key   |
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
-* index on `[liker_id, post_id] unique: true`
+* index on `[liker_id, quest_id] unique: true`
 * `liker_id` refers to `users`
-* `post_id` refers to `posts`
+* `quest_id` refers to `quests`
 
 ***
 
@@ -102,16 +102,16 @@
 
 ## `post_tags`
 ***
-| **Column Name** |**Data Type**|           **Details**            |
-|:---------------:|:-----------:|:--------------------------------:|
-| `id`            | integer     | not null, primary key            |
-| `post_id`       | integer     | not null, indexed, foreign key   |
-| `tag_id`        | integer     | not null, indexed, foreign key   |
-| `created_date`  | datetime    | not null                         |
-| `edited_date`   | datetime    | not null                         |
+| **Column Name**  |**Data Type**|           **Details**            |
+|:----------------:|:-----------:|:--------------------------------:|
+| `id`             | integer     | not null, primary key            |
+| `quest_id`       | integer     | not null, indexed, foreign key   |
+| `tag_id`         | integer     | not null, indexed, foreign key   |
+| `created_date`   | datetime    | not null                         |
+| `edited_date`    | datetime    | not null                         |
 
-* index on `[post_id, tag_id] unique: true`
-* `post_id` refers to `posts`
+* index on `[quest_id, tag_id] unique: true`
+* `quest_id` refers to `quests`
 * `tag_id` refers to `tags`
 
 ***
