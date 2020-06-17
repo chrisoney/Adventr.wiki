@@ -15,7 +15,7 @@
       },
       2: {
         id: 2,
-        username: "CrixusTheDestoyer",
+        username: "CrixusTheDestroyer",
         email: "rainbowsNkittens53@yahoo.com",
         guild_name: "",
         guild_description: "",
