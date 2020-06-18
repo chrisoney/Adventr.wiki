@@ -34,4 +34,6 @@ Adventr, a tumblr clone, is a is a social media application that allows users to
 * Displays user's own quests and any they've reblogged
 * User can customize their own guild's display with background image
 
-
+### 10. Bonus: Tags (07/05/2020, 3 days)
+* Tags can be added to posts with party ranks and member roles (Silver rank, Ice mage, etc)
+* Users can select tags to watch for, which will curate the feed further
