@@ -7,5 +7,5 @@
 * [MVP List](https://github.com/chrisoney/Adventr/wiki/MVP-List)
 * [Project Schema](https://github.com/chrisoney/Adventr/wiki/Schema)
 * [Sample State](https://github.com/chrisoney/Adventr/wiki/Sample-State)
-* Frontend Routes
+* [Frontend Routes](https://github.com/chrisoney/Adventr/wiki/Frontend-Routes)
 * Backend Routes
