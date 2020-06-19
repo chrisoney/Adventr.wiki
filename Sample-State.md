@@ -95,7 +95,7 @@
         follower_id: 3,
         followed_id: 1
       }
-    }
+    },
     likes: {
       1: {
         id: 1,
@@ -129,7 +129,7 @@
         id: 5,
         tag_name: "Enchanter"
       }
-    }
+    },
     quest_tags: {
       1: {
         id: 1,
