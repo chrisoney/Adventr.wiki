@@ -14,7 +14,7 @@ Adventr, a tumblr clone, is a is a social media application that allows users to
 
 ### 4. Feed (06/27/2020, 2 days)
 * Users have a private feed of other user's quests
-* Users have a public guild with their own quests
+* Users have a public show page with their own quests
 
 ### 5. Follows (06/29/2020, 1 day)
 * Users can follow other guilds
@@ -30,7 +30,7 @@ Adventr, a tumblr clone, is a is a social media application that allows users to
 * Users can add commentary to quests from other guilds
 * Quests that have been reblogged will display in user's own guild
 
-### 9. Bonus: User show page (guild) (07/03/2020, 2 days)
+### 9. Bonus: User modal (guild) (07/03/2020, 2 days)
 * Displays user's own quests and any they've reblogged
 * User can customize their own guild's display with background image
 
