@@ -23,7 +23,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/edit/:type/:id`
   * `QuestForm`
 * `/explore`
-  * `Quest Index`
+  * `QuestIndex`
     * `QuestIndexItem`
 * `/likes`
   * `QuestIndex`
