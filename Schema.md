@@ -45,14 +45,14 @@
 | **Column Name**  |**Data Type**|           **Details**            |
 |:----------------:|:-----------:|:--------------------------------:|
 | `id`             | integer     | not null, primary key            |
-| `author_id`      | integer     | not null, indexed, foreign key   |
+| `reblogger_id`   | integer     | not null, indexed, foreign key   |
 | `quest_id`       | integer     | not null, indexed, foreign key   |
 | `body`           | string      | not null                         |
 | `created_date`   | datetime    | not null                         |
 | `edited_date`    | datetime    | not null                         |
 
-* index on `[author_id, quest_id] unique: true`
-* `author_id` refers to `users`
+* index on `[reblogger_id, quest_id] unique: true`
+* `reblogger_id` refers to `users`
 * `quest_id` refers to `quests`
 
 ***
@@ -94,10 +94,11 @@
 | **Column Name** |**Data Type**|           **Details**            |
 |:---------------:|:-----------:|:--------------------------------:|
 | `id`            | integer     | not null, primary key            |
-| `tag_name`      | string      | not null                         |
+| `tag_name`      | string      | not null, indexed                |
 | `created_date`  | datetime    | not null                         |
 | `edited_date`   | datetime    | not null                         |
 
+* index on `[tag_name] unique: true`
 ***
 
 ## `quest_tags`
