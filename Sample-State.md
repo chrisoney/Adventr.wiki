@@ -34,7 +34,7 @@
         followings: [1],
         postIds: [],
         likes: [1, 2]
-      }
+      },
     },
     quests: {
       1: {
@@ -63,7 +63,7 @@
         attachments: [],
         likesIds: [3],
         authorId: 2 
-      }
+      },
     },
     reblogs: {
       1: {
@@ -71,30 +71,30 @@
          author_id: 2,
          quest_id: 1,
          body: "Crixus will demolish any foe that crosses his path, so please lift the silver rank restriction."
-      }
+      },
       2: {
          id: 2,
          author_id: 1,
          quest_id: 3,
          body: "We have an appraiser on staff, though it doesn't look enchanted. Just dirty."
-      }
+      },
     },
     follows: {
       1: {
         id: 1,
         follower_id: 1,
         followed_id: 2
-      }
+      },
       2: {
         id: 2,
         follower_id: 2,
         followed_id: 1
-      }
+      },
       3: {
         id: 3,
         follower_id: 3,
         followed_id: 1
-      }
+      },
     },
     likes: {
       1: {
@@ -112,51 +112,51 @@
       1: {
         id: 1,
         tag_name: "Bronze Rank"
-      }
+      },
       2: {
         id: 2,
         tag_name: "Silver Rank"
-      }
+      },
       3: {
         id: 3,
         tag_name: "Fire specialist"
-      }
+      },
       4: {
         id: 4,
         tag_name: "Necromancer"
-      }
+      },
       5: {
         id: 5,
         tag_name: "Enchanter"
-      }
+      },
     },
     quest_tags: {
       1: {
         id: 1,
         quest_id: 1,
         tag_id: 2
-      }
+      },
       2: {
         id: 2,
         quest_id: 2,
         tag_id: 1
-      }
+      },
       3: {
         id: 3,
         quest_id: 1,
         tag_id: 3
-      }
+      },
       4: {
         id: 4,
         quest_id: 2,
         tag_id: 4
-      }
+      },
       5: {
         id: 5,
         quest_id: 3,
         tag_id: 5
-      }
-    }  
+      },
+    }, 
   },
   ui: {
     loading: true/false
