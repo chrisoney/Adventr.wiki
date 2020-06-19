@@ -58,7 +58,7 @@
       3: {
         id: 3,
         type: "img",
-        title: "Dagger appraisal"
+        title: "Dagger appraisal",
         description: "Found in Almeti ruins. May have poison enchantment",
         attachments: [],
         likesIds: [3],
