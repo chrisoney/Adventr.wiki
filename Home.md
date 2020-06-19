@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/E1jaBVW.jpg)
 
-# Welcome to the Adventr wiki!
-## Contents
+ Welcome to the Adventr wiki!
+### Adventr Design Documents
 
 * Link to the live page
 * [MVP List](https://github.com/chrisoney/Adventr/wiki/MVP-List)
